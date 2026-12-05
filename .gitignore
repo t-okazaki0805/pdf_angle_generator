@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+
+# 環境ファイル
+.venv
+poppler*
+
+# 入力ファイル
+*.pdf
+
+# 出力ディレクトリ
+output/
+
+# その他
+*.log
+*.tmp
